@@ -6,6 +6,7 @@
 
 ## Other libraries
 - https://github.com/chenkonturek/MRS_MRI_libs
+- https://scion.duhs.duke.edu/svn/sample_data/siemens_rda_export/read_rda102.m
 
 ## Discussions
 - https://groups.google.com/d/msg/tarquin_users_group/BwHxwkOAZNw/uDpQo7TwBAAJ
